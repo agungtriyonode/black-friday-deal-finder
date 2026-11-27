@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Radar — Real Black Friday Deals, Checked Today</title>
+<meta name="description" content="36 real Black Friday and Cyber Monday deals at 6 stores, each price-checked today with its store link, usual price and an honest read on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#/">Bargain Radar</a>
+    <p class="tagline">Real Black Friday deals. Checked today. No made-up prices.</p>
+  </div>
+</header>
+
+<section class="hero wrap">
+  <h1>Black Friday 2026, without the fake discounts</h1>
+  <p class="hero-sub">Every deal below was found and price-checked by hand on Friday 27 November 2026 — at the store, or in a deals roundup that names the store. Each card shows the sale price, the usual price, the discount, when it was checked, and an honest verdict: a new low, a strong price, or just a routine sale.</p>
+  <p class="stats" id="stats"></p>
+</section>
+
+<section class="controls wrap" aria-label="Find a deal">
+  <div class="control-row">
+    <label class="search-label">Search
+      <input id="search" type="search" placeholder="Try “airpods”, “tv”, “dyson”…" autocomplete="off">
+    </label>
+    <label>Store
+      <select id="store"></select>
+    </label>
+    <label>Discount
+      <select id="min-discount"></select>
+    </label>
+    <label>Sort by
+      <select id="sort"></select>
+    </label>
+    <button type="button" id="clear-filters" class="btn ghost">Clear filters</button>
+  </div>
+  <div class="chips" id="categories" role="group" aria-label="Category"></div>
+  <p class="count" id="count"></p>
+</section>
+
+<main class="wrap" id="app"></main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <h2>How to read this board</h2>
+    <ul class="legend">
+      <li><span class="signal signal-new-low">New low</span> — the lowest price this product has reached: a genuine record cut.</li>
+      <li><span class="signal signal-strong">Strong price</span> — a deep, real cut on a current product, well below its usual price.</li>
+      <li><span class="signal signal-routine">Routine sale</span> — a fair cut, but the product lands near this price often. Buy it for the product, not the discount.</li>
+    </ul>
+    <p class="method">Method: prices were read on 27 November 2026 from store pages and from deals roundups that name the store (9to5Toys, TechResearchOnline, Neeshu, DealNews, USA Today, Mashable); five kitchen and beauty rows were verified on the store’s own site on 25 November 2026 by SooMuch. A product with no verifiable usual price is left off the board. “View at” opens the store’s own search for that exact product — the store page is the final word, because Black Friday prices move fast.</p>
+    <p class="method">Bargain Radar is an independent deal board for Black Friday and Cyber Monday 2026. Store names belong to their owners; prices in US dollars.</p>
+  </div>
+</footer>
+</body>
+</html>
